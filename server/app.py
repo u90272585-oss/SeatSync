@@ -397,7 +397,8 @@ def create_app(database_path=None, *, production=None, clock=None):
         # Never expose SQLite, .env, Python sources, tests or virtual environments.
         parts = Path(filename).parts
         root_files = {'index.html', 'darina-home.html', 'admin.dashbroad.html', 'booking-home.html',
-                      'team-demo.html', 'darina-style.css', 'darina-main.js'}
+                      'team-demo.html', 'darina-style.css', 'darina-main.js',
+                      'robots.txt', 'sitemap.xml'}
         if any(part.startswith('.') for part in parts):
             raise APIError(404, 'Not found.')
         if filename not in root_files and (len(parts) < 2 or parts[0] not in {'css', 'js', 'assets', 'pages'}):

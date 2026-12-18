@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /pages/admin.html
+Disallow: /pages/account.html
+Disallow: /pages/payment.html
+Disallow: /pages/confirmation.html
+Disallow: /pages/my-bookings.html
+
+Sitemap: https://uuulllluo324932ujdsnanc.pythonanywhere.com/sitemap.xml
